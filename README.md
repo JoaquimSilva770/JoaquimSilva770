@@ -1,8 +1,8 @@
 # Joaquim Silva
 
-I am an Economics student building Python research projects around markets, probability, event-driven investing, and trading strategy design.
+I am an MSc Finance & Accounting student at Imperial College London, with a First Class BSc in Management with Finance from the University of Warwick.
 
-My work focuses on turning messy market data into repeatable research workflows: cleaning data, building transparent notebooks, testing simple hypotheses, and checking whether an idea survives costs, timing, liquidity, and robustness checks.
+I build Python research projects around prediction markets, event-driven investing, market microstructure, and trading strategy design. My current research looks at information transmission between prediction markets and financial markets, with a focus on timing, liquidity, transaction costs, signal decay, and robustness.
 
 ## Featured Work
 
@@ -10,33 +10,33 @@ My work focuses on turning messy market data into repeatable research workflows:
 
 [prediction-market-research-framework](https://github.com/JoaquimSilva770/prediction-market-research-framework)
 
-A Python research framework for studying prediction-market pricing against related financial-market data. The project covers timestamp alignment, stale quote handling, rolling features, markouts, simple backtests, and liquidity-aware strategy research.
+A Python research framework for studying whether prediction-market implied probabilities move before, after, or alongside related financial-market prices. The project covers timestamp alignment, stale quote handling, rolling features, markouts, simple backtests, and liquidity-aware strategy research.
 
 Main themes:
 
 - Prediction-market data cleaning and alignment
 - Cross-market lead-lag analysis
-- Strategy markouts with spread and execution assumptions
+- Strategy markouts with spread, timing, and execution assumptions
 - Research notebooks written for inspection and reproducibility
 
 ### IMC Prosperity Research Review
 
 [imc-prosperity-research-review](https://github.com/JoaquimSilva770/imc-prosperity-research-review)
 
-A public review of my IMC Prosperity trading-challenge work. The repo reconstructs research around fair value, market making, inventory risk, P&L attribution, and stress testing using clean notebooks and Python modules.
+A public review of my IMC Prosperity trading-challenge research. The repo reconstructs work around fair value, market making, inventory risk, P&L attribution, and stress testing using clean notebooks and Python modules.
 
 Main themes:
 
 - Market microstructure and fair-value modelling
 - Inventory-aware trading logic
 - Backtesting and P&L decomposition
-- Competition research translated into public-facing analysis
+- Strategy failure modes and robustness checks
 
 ### Biotech Catalyst Event Research
 
 [biotech-catalyst-event-research](https://github.com/JoaquimSilva770/biotech-catalyst-event-research)
 
-A Python reconstruction of a biotech catalyst event strategy, focused on PDUFA-style approval events, abnormal returns, break-even approval probabilities, and checklist-based probability gaps.
+A Python reconstruction of my UK Investment Competition biotech catalyst strategy. The project focuses on PDUFA-style approval events, abnormal returns, break-even approval probabilities, and checklist-based probability gaps.
 
 Main themes:
 
@@ -45,16 +45,24 @@ Main themes:
 - Break-even approval analysis
 - Turning an Excel investment process into a reproducible Python workflow
 
+## Background
+
+- MSc Finance & Accounting, Imperial College London
+- BSc Management with Finance, University of Warwick, First Class Honours
+- Quantitative Research Analyst at D+A Strategies, researching equity screens and strategy backtests in Python/R
+- UK Investment Competition 2025 National Champion, Healthcare & Industrials strategy
+- IMC Prosperity 4 trading research, focused on simulated markets, market making, fair value, inventory risk, and execution
+
 ## Research Interests
 
 - Prediction markets and market-implied probabilities
 - Event-driven investing
 - Market microstructure
 - Algorithmic trading research
+- Portfolio analytics and factor exposure
 - Robust backtesting and strategy validation
 - Python tools for financial research
 
 ## Tools
 
-Python, pandas, NumPy, matplotlib, Jupyter, SQLite, pytest, ruff, Git, GitHub.
-
+Python, pandas, NumPy, matplotlib, Jupyter, SQLite, pytest, ruff, Git, GitHub, Excel, PowerPoint.
