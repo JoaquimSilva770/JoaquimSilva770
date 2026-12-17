@@ -1,6 +1,6 @@
 # Joaquim Silva
 
-I earned a BSc in Management with Finance at the University of Warwick (First Class Honours) and went on to study for an MSc in Finance & Accounting at Imperial College London. At D+A Strategies, my work as a Quantitative Research Analyst has focused on equity screens and strategy backtests in Python and R.
+I earned a BSc in Management with Finance at the University of Warwick (First Class Honours) and went on to study for an MSc in Finance & Accounting at Imperial College London. As a Quantitative Trading Analyst at D+A Strategies, I backtested yen-funded FX carry trades in Python and studied how financing and storage costs affected the profitability of copper spot-forward trades.
 
 I'm interested in what happens between spotting a price discrepancy and getting a trade filled. That question comes up in two of my projects, from stale prediction-market quotes to the cost of trading several legs of a basket in IMC Prosperity.
 
