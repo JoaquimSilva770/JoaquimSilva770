@@ -14,6 +14,10 @@ The [execution notebook](https://github.com/JoaquimSilva770/prediction-market-re
 
 In Round 5 the five PEBBLES prices summed to almost 50,000. Trading the basket meant crossing five spreads, and the replay left inventory in every leg. The [Round 5 notebook](https://github.com/JoaquimSilva770/imc-prosperity-research-review/blob/main/notebooks/05_round5_execution_research_pipeline.ipynb) follows that result and the market-making and mean-reversion strategies I tested.
 
+## [GSA Capital SPARK 2026](https://github.com/JoaquimSilva770/gsa-spark-2026)
+
+I finished 8th with 34 points, level on points with the winner. I wrote up all 21 rounds, including why I [missed the crowd forecast](https://github.com/JoaquimSilva770/gsa-spark-2026/blob/main/notes/forecast.md) and how I [counted the ways to make £5](https://github.com/JoaquimSilva770/gsa-spark-2026/blob/main/notes/coins.md) after my first working solution timed out.
+
 ## [UK Investment Competition](https://github.com/JoaquimSilva770/biotech-catalyst-event-research)
 
 I worked on the Healthcare and Industrials strategy for the winning team in the 2025 national competition. I rebuilt the biotech part of our Excel analysis in Python. Three of the twelve companies that received FDA approval underperformed the S&P 500 over the event window.
