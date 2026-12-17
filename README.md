@@ -1,68 +1,25 @@
 # Joaquim Silva
 
-I am an MSc Finance & Accounting student at Imperial College London, with a First Class BSc in Management with Finance from the University of Warwick.
+I earned a BSc in Management with Finance at the University of Warwick (First Class Honours) and went on to study for an MSc in Finance & Accounting at Imperial College London. At D+A Strategies, my work as a Quantitative Research Analyst has focused on equity screens and strategy backtests in Python and R.
 
-I build Python research projects around prediction markets, event-driven investing, market microstructure, and trading strategy design. My current research looks at information transmission between prediction markets and financial markets, with a focus on timing, liquidity, transaction costs, signal decay, and robustness.
+I'm interested in what happens between spotting a price discrepancy and getting a trade filled. That question comes up in two of my projects, from stale prediction-market quotes to the cost of trading several legs of a basket in IMC Prosperity.
 
-## Featured Work
+## [Prediction markets](https://github.com/JoaquimSilva770/prediction-market-research-framework)
 
-### Prediction Market Research Framework
+If Tesla moves first, can I still trade at the price I saw on the prediction market? I built a Python backtester that walks the order book, tracks partial fills and keeps a separate cost basis for each position.
 
-[prediction-market-research-framework](https://github.com/JoaquimSilva770/prediction-market-research-framework)
+The [execution notebook](https://github.com/JoaquimSilva770/prediction-market-research-framework/blob/main/notebooks/04_multi_position_execution_backtest.ipynb) uses synthetic prices for Tesla, Bitcoin, crude oil and a Fed decision. The delay is built into the simulation so I can check how the engine handles it.
 
-A Python research framework for studying whether prediction-market implied probabilities move before, after, or alongside related financial-market prices. The project covers timestamp alignment, stale quote handling, rolling features, markouts, simple backtests, and liquidity-aware strategy research.
+## [IMC Prosperity 4](https://github.com/JoaquimSilva770/imc-prosperity-research-review)
 
-Main themes:
+In Round 5 the five PEBBLES prices summed to almost 50,000. Trading the basket meant crossing five spreads, and the replay left inventory in every leg. The [Round 5 notebook](https://github.com/JoaquimSilva770/imc-prosperity-research-review/blob/main/notebooks/05_round5_execution_research_pipeline.ipynb) follows that result and the market-making and mean-reversion strategies I tested.
 
-- Prediction-market data cleaning and alignment
-- Cross-market lead-lag analysis
-- Strategy markouts with spread, timing, and execution assumptions
-- Research notebooks written for inspection and reproducibility
+## [UK Investment Competition](https://github.com/JoaquimSilva770/biotech-catalyst-event-research)
 
-### IMC Prosperity Research Review
+I worked on the Healthcare and Industrials strategy for the winning team in the 2025 national competition. I rebuilt the biotech part of our Excel analysis in Python. Three of the twelve companies that received FDA approval underperformed the S&P 500 over the event window.
 
-[imc-prosperity-research-review](https://github.com/JoaquimSilva770/imc-prosperity-research-review)
-
-A public review of my IMC Prosperity trading-challenge research. The repo reconstructs work around fair value, market making, inventory risk, P&L attribution, and stress testing using clean notebooks and Python modules.
-
-Main themes:
-
-- Market microstructure and fair-value modelling
-- Inventory-aware trading logic
-- Backtesting and P&L decomposition
-- Strategy failure modes and robustness checks
-
-### Biotech Catalyst Event Research
-
-[biotech-catalyst-event-research](https://github.com/JoaquimSilva770/biotech-catalyst-event-research)
-
-A Python reconstruction of my UK Investment Competition biotech catalyst strategy. The project focuses on PDUFA-style approval events, abnormal returns, break-even approval probabilities, and checklist-based probability gaps.
-
-Main themes:
-
-- Event-driven equity research
-- Probability and payoff modelling
-- Break-even approval analysis
-- Turning an Excel investment process into a reproducible Python workflow
-
-## Background
-
-- MSc Finance & Accounting, Imperial College London
-- BSc Management with Finance, University of Warwick, First Class Honours
-- Quantitative Research Analyst at D+A Strategies, researching equity screens and strategy backtests in Python/R
-- UK Investment Competition 2025 National Champion, Healthcare & Industrials strategy
-- IMC Prosperity 4 trading research, focused on simulated markets, market making, fair value, inventory risk, and execution
-
-## Research Interests
-
-- Prediction markets and market-implied probabilities
-- Event-driven investing
-- Market microstructure
-- Algorithmic trading research
-- Portfolio analytics and factor exposure
-- Robust backtesting and strategy validation
-- Python tools for financial research
+The [Cytokinetics case](https://github.com/JoaquimSilva770/biotech-catalyst-event-research/blob/main/notebooks/02_probability_gap_case_study.ipynb) shows how our assumptions about the upside and downside affected the approval probability implied by the share price.
 
 ## Tools
 
-Python, pandas, NumPy, matplotlib, Jupyter, SQLite, pytest, ruff, Git, GitHub, Excel, PowerPoint.
+Python, pandas, NumPy, Matplotlib, Jupyter, SQLite, pytest, Ruff, Git, GitHub, Excel and PowerPoint.
